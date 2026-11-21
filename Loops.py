@@ -61,8 +61,9 @@ attempts = 0
 max_attempts = 5
 
 while attempts <= max_attempts:
-     attempts +=1 
+     
      guess = str(input("enter the word you think magic: "))
+     attempts +=1
 
      if guess ==  magic_word:
           print("Oo You found magic word! Great attempt")
