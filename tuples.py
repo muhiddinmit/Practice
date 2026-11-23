@@ -45,4 +45,50 @@ print(animals[2])
 
 print(f"the type of mixed_obj is {type(mixed_obj)}, and {mixed_obj}")
 
-animals[0]="bird"
+
+# this below gives error because as we said above tuple is immutable!!!
+# animals[0]="bird"
+# print (animals)
+
+print("====== Unpacking arguments =======")
+
+groups = ["MIT", "Devex", "Stanford", "Harvard"]
+
+(x, y, *z) = groups
+print(f" the x is {x}, the y is {y}")
+print("z is ", z)  # list
+
+# args --> tuple 
+
+def calculate(*args):
+    print(f"The args {args}")
+    total = 1
+
+    for x in args:
+        total *=x
+
+    print(f' the last total {total}')
+    return total
+
+# call
+
+calculate(5,4,10)
+calculate(10,2)
+
+print("-----------")
+# **kwargs ---> dictinary
+
+def introduce(**kwargs):
+    print(f'the type of **kwargs is {kwargs}')
+    print(f'Hi my name is {kwargs['Name']} and I am {kwargs['age']} years old!')
+
+introduce(Name ="John", age =26, single = True)
+
+
+def greeting(*args, **kwargs):
+    print('the *args', args)
+    print('the **kwargs',kwargs)
+
+#call
+
+greeting("Hi", True,10, Name ='John', age = 26)
