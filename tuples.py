@@ -92,3 +92,15 @@ def greeting(*args, **kwargs):
 #call
 
 greeting("Hi", True,10, Name ='John', age = 26)
+
+
+print('---- zip -----')
+
+tuple1 = (10, 20, 30, 40)
+tuple2 = ('a', 'b', 'c')
+
+zipped =zip(tuple1, tuple2)
+print(f'zipped :{zipped}')
+
+result = list(zipped)
+print("result:", result)
