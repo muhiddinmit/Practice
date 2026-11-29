@@ -103,7 +103,7 @@ print("---------------")
 cars2 = [("Tayota", 70),
          ("BMW", 85),
          ("Mercedec Benz", 90),
-         ("Ferrari", 50)]
+         ("Ferrari", 60)]
 
 
 cars_result = []
