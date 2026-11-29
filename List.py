@@ -72,3 +72,56 @@ print(f"people(1) {people}")
 
 people.sort(key = lambda person: person [1] )
 print(f"people(2) sorted by age : {people}")
+
+
+print("========= Enumerate, map, filter ============")
+
+# enumerate
+
+animals =['dog', 'fish', 'lion']
+
+for  element in enumerate(animals):
+    print(element)
+
+for (index, value ) in enumerate(animals):
+    print(f'the index : {index}, and the value : {value}')
+
+
+cars = dict( brand ="Ferrari", year = 2025)
+
+print(f"{cars} and its type is {type(cars)}")
+
+result = cars.get("brand")  
+print("brand :", result)
+
+for key, value in cars.items():
+    print(f" the key is {key}, and the value is {value}")
+
+print("---------------")
+# map 
+
+cars2 = [("Tayota", 70),
+         ("BMW", 85),
+         ("Mercedec Benz", 90),
+         ("Ferrari", 50)]
+
+
+cars_result = []
+for element in cars2 :
+    cars_result.append(element[0])
+print("cars_result", cars_result)   
+
+
+cars_result = map(lambda element : element[0], cars2)
+print(f" {cars_result}, the type of cars_result is {type(cars_result)}")
+
+new_result = list(cars_result)
+print("new_result", new_result)
+
+
+# filter
+#filter lets get cars  (year >80)
+print('-----------------------------------------------')
+
+new_cars = filter (lambda element: element[1] >= 80, cars2 )
+print(list(new_cars))
