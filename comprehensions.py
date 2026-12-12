@@ -18,7 +18,7 @@ comprehension genral syntax :
 """
 
 # list comp.
-numbers = [1, 3, 4, 5, 8, 10]
+numbers = [1, 3, 4, 3, 5, 8, 10]
 
 new_numbers = [*numbers]
 print("new_numbers", new_numbers)  # a version
@@ -36,4 +36,19 @@ print("list_people", list_people)
 
 people_age = [person[0] for person in people if person[1] > 25]
 print("-------------------")
-print("people_age", people_age)
+print("people_age", people_age)  # version c
+
+
+print("========== set & dictionary comp =========")
+set_numbs = {*numbers}  # a version
+print("set_numbs", set_numbs)
+
+print("------------------")
+
+dict_people = {person[0]: person[1] for person in people}  # version b
+print("dict_people", dict_people)
+
+print("------------------")
+
+dic_people = {person[0]: person[1] for person in people if person[1] > 30}
+print("dic_people", dic_people)
