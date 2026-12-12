@@ -52,3 +52,34 @@ print("------------------")
 
 dic_people = {person[0]: person[1] for person in people if person[1] > 30}
 print("dic_people", dic_people)
+
+
+print("-----------------")
+students = [
+    {"name": "Ali", "score": 85},
+    {"name": "Vali", "score": 45},
+    {"name": "Hasan", "score": 92},
+    {"name": "John", "score": 65},
+    {"name": "Ali", "score": 85},
+    {"name": "Sarah", "score": 38},
+    {"name": "David", "score": 76},
+    {"name": "Mike", "score": 55},
+]
+
+# 1
+print("-------------- 1 ------------------")
+list_students = [student["name"] for student in students if student["score"] >= 70]
+print("list_studetn", list_students)
+
+# 2
+print("-------- 2-----------------")
+uniq_student = {student["name"] for student in students}
+print(uniq_student)
+
+# 3
+print("-----------  3 ------------")
+
+dict_student = {
+    student["name"]: student["score"] for student in students if student["score"] > 50
+}
+print(dict_student)
