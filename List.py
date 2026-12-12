@@ -121,7 +121,7 @@ print("new_result", new_result)
 
 # filter
 #filter lets get cars  (year >80)
-print('-----------------------------------------------')
+print('--------------------- filter ------------------------')
 
 new_cars = filter (lambda element: element[1] >= 80, cars2 )
 print(list(new_cars))
