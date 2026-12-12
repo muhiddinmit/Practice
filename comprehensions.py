@@ -1,0 +1,39 @@
+"""
+Comprehension
+
+(1) What is comprrehension & list comp
+(2) set and dictionary comprehension
+
+"""
+
+print("======== Whats comprehension and list comp ====")
+
+# comprehension acts like spread operator
+"""
+comprehension genral syntax :
+(1) *iterable
+(2) <expresioon> for item in iterable
+(3) <expression for item in iterable <condition>
+
+"""
+
+# list comp.
+numbers = [1, 3, 4, 5, 8, 10]
+
+new_numbers = [*numbers]
+print("new_numbers", new_numbers)  # a version
+
+print(numbers is new_numbers)
+print("--------------")
+
+print(id(numbers), id(new_numbers))
+
+
+print("---------------------")
+people = [("John", 20), ("Albert", 30), ("Jackson", 25), ("Ali", 35)]
+list_people = [person[0] for person in people]  # b version
+print("list_people", list_people)
+
+people_age = [person[0] for person in people if person[1] > 25]
+print("-------------------")
+print("people_age", people_age)
