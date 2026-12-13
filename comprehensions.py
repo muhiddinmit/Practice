@@ -54,6 +54,8 @@ dic_people = {person[0]: person[1] for person in people if person[1] > 30}
 print("dic_people", dic_people)
 
 
+# problem set
+
 print("-----------------")
 students = [
     {"name": "Ali", "score": 85},

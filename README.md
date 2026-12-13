@@ -29,6 +29,10 @@ git pull origin master
 -operations & conditions
 -loops
 -oop
+-data types (list, set, dict, tuple)
+-arrays & set
+-comprehension
+-packages & debugging
 
 
 ```
